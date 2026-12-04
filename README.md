@@ -1,368 +1,215 @@
-# INDIGO — India's Gateway to Opportunities
+# MARG — Making A Road to Growth
 
-### Discover. Develop. Progress.
+### India's Gateway to Opportunities
 
-**INDIGO** is a student-focused opportunity discovery and career-planning platform designed to help young people in India understand their options, identify eligibility requirements, discover opportunities, and plan their next steps.
+MARG is a youth-focused opportunity discovery platform designed to help students and young individuals across India navigate education, careers, skills, scholarships, internships, government schemes, and employment opportunities.
 
-Instead of making students navigate dozens of scattered websites, INDIGO brings career exploration, skill-gap assessment, scholarships, government schemes, internships, recruitment pathways, and personal planning tools together in one accessible platform.
-
----
-
-## 🎯 Our Vision
-
-Millions of students across India have ambitions, but finding the right information can be difficult.
-
-Information about scholarships, career pathways, government recruitment, internships, and skill-development programmes is often spread across different websites. Students may struggle to understand:
-
-- Which opportunities are relevant to them?
-- What qualifications do they need?
-- Are they currently eligible?
-- What skills or requirements are they missing?
-- What should they do next?
-- Where can they find the official application or notification?
-
-**INDIGO aims to bridge this information gap.**
-
-Our goal is to make opportunities easier to discover and pathways easier to understand, especially for students from Tier 2 and Tier 3 cities and underserved communities.
-
-## 💡 The Problem We Address
-
-Students frequently encounter four major challenges:
-
-1. **Scattered Information:** Relevant opportunities are distributed across multiple government and institutional portals.
-2. **Eligibility Confusion:** Students may not understand whether they meet the requirements of a particular opportunity.
-3. **Lack of Direction:** Discovering an opportunity is not enough; students also need to understand how to prepare for it.
-4. **Missed Deadlines:** Important application dates and recruitment milestones can be difficult to track.
-
-INDIGO addresses these challenges through a unified discovery and planning experience.
+Our mission is simple: **Make opportunities easier to discover, understand, and access — regardless of where a student comes from.**
 
 ---
 
-## ✨ Key Features
+## 🌱 The Problem
 
-### 1. School Career Explorer
+Many students, particularly those from Tier 2 and Tier 3 cities, struggle to find reliable information about:
 
-Designed for students in Classes 11 and 12.
+- Career options after school.
+- Degrees and qualifications required for different professions.
+- Scholarships and financial assistance.
+- Internships and skill-development opportunities.
+- Government schemes and recruitment opportunities.
+- Career pathways after completing a college degree.
 
-Students can explore career possibilities across three academic streams:
+Information is often scattered across multiple websites, portals, and government platforms.
 
-- Science
-- Commerce
-- Humanities
+MARG aims to bring these pathways together in one accessible platform.
 
-Each career entry provides information such as:
+## 💡 Our Solution
 
-- Career description and pathway
-- Typical educational qualifications
-- Indicative salary ranges
-- Suggested preparation routes
-- Foundational skills to explore
+MARG provides a structured environment where users can explore opportunities according to their current educational or career stage.
 
-The purpose is to help students understand the possibilities associated with their stream before making important educational decisions.
+Instead of leaving users with scattered information, MARG aims to help them understand what they can pursue, what they need to qualify, and where they can take their next step.
 
-### 2. College Career Pathways
+## 🎯 Core Sections
 
-Undergraduate students can explore possible career directions based on their degree or field of study.
+### 1. School Segment
 
-The platform presents potential career pathways and suggested next steps, helping students understand how their current education may connect to future professional opportunities.
+Designed for Class 11 and Class 12 students.
 
-These pathways are illustrative, not guaranteed employment outcomes.
+Students can explore:
 
-### 3. Government Jobs Finder
+- Science, Commerce, and Humanities streams.
+- Prominent career opportunities under each stream.
+- Required degrees and qualifications.
+- Indicative salary and package information.
+- Relevant scholarships and financial assistance.
 
-A recruitment discovery section that helps users explore government recruitment routes according to their educational qualifications.
+### 2. College Segment
 
-Users can select from qualification levels such as:
+Designed for undergraduate students.
 
-- Class 10
-- Class 12
-- ITI / Diploma
-- Bachelor's degree
-- Engineering degree
-- Relevant postgraduate degree
+Students can explore:
 
-The directory provides recruitment-related information and links to official recruiting authorities.
+- Career opportunities related to their degree.
+- Possible professional pathways.
+- Relevant internships.
+- Skills required for different career roles.
+- Opportunities to improve their employability.
 
-**Important:** Listing a recruitment route does not mean that a vacancy is currently open. Users must verify live vacancies, eligibility, dates, and application requirements through the official notification.
+### 3. Jobs Segment
 
-### 4. Government Schemes & Scholarships
+Designed for individuals exploring employment opportunities.
 
-A central discovery section for government scholarships, schemes, skill-development programmes, and youth initiatives.
+Users can discover:
 
-Users can:
+- Government recruitment opportunities.
+- Relevant qualifications and eligibility requirements.
+- Recruitment information and official portals.
+- Potential employment pathways based on their education.
 
-- Browse available categories.
-- Search for relevant programmes.
-- Explore programme descriptions.
-- Visit official government sources.
+### 4. Schemes & Scholarships
 
-The platform distinguishes programme discovery from an active application window. Users are directed to official portals to confirm current application status and eligibility.
+A dedicated discovery space for financial and educational support.
+
+The goal is to make it easier to find:
+
+- Government scholarships.
+- Educational assistance schemes.
+- Student welfare initiatives.
+- Relevant eligibility information.
+- Official application portals.
 
 ### 5. Career Explorer
 
-A searchable career catalogue that allows students to explore career options across Science, Commerce, and Humanities.
+Helps users discover different career possibilities and understand the educational pathways associated with them.
 
-Users can filter careers by stream and search using career names, qualifications, or keywords.
+### 6. What Next?
 
-Each career entry provides educational requirements, indicative pay information, and a suggested pathway.
+Helps users think about their next educational or professional step based on their current stage.
 
-### 6. What Should I Do Next?
+### 7. Skill Gap
 
-A guided planning tool that helps users turn their current educational stage and goals into practical next steps.
-
-Users can select:
-
-- Their current stage of education.
-- Their stream or study area.
-- Their primary goal.
-- Their available weekly preparation time.
-
-INDIGO then generates a suggested action checklist.
-
-The tool is designed to provide direction, not make decisions on behalf of students.
-
-### 7. Skill Gap Finder
-
-A self-assessment tool that helps users understand the foundational skills associated with selected careers.
-
-Available career profiles include:
-
-- Software Developer
-- Cybersecurity Analyst
-- Data Analyst
-- Doctor
-- Chartered Accountant
-- Lawyer
-- Graphic / UX Designer
-- Financial Analyst
-
-Users can mark skills they have practised and view a checklist of areas they may want to develop.
-
-This is a self-assessment, not a professional certification or verified proficiency test.
+Highlights the skills associated with different career pathways and helps users understand what they may need to learn.
 
 ### 8. Recruitment Calendar
 
-A personal deadline-tracking tool for recruitment and examination milestones.
-
-Users can:
-
-- Add recruitment or examination names.
-- Record important dates.
-- Select milestone types.
-- Add official notification links.
-- Remove saved entries.
-
-Saved dates are stored in the browser on the current device. They are not synchronised across devices.
-
-### 9. Personal Profile, Goals & Journey
-
-INDIGO also includes personal planning sections that help users organise their information, goals, and progress.
-
-These sections are intended to make opportunity discovery part of a more structured personal journey.
-
-### 10. Data Sources & Trust Information
-
-INDIGO is designed around transparent information and official-source verification.
-
-The platform complements established services and portals rather than replacing them.
-
-Examples of relevant public platforms include:
-
-- [myScheme](https://www.myscheme.gov.in/)
-- [National Scholarship Portal](https://scholarships.gov.in/)
-- [National Career Service](https://www.ncs.gov.in/)
-- [MY Bharat](https://mybharat.gov.in/)
-- [Skill India Digital Hub](https://www.skillindiadigital.gov.in/)
-- [DigiLocker](https://www.digilocker.gov.in/)
-
-Users should always consult the relevant official authority for the latest eligibility criteria, application windows, recruitment notifications, and deadlines.
+Provides a structured way to follow recruitment-related dates and important opportunities.
 
 ---
 
-## 🧭 How INDIGO Works
+## 👥 Who Is MARG For?
 
-The core experience follows a simple process:
+MARG is designed primarily for:
 
-**1. Tell us about yourself**
+- Class 11 and 12 students.
+- Undergraduate college students.
+- Fresh graduates.
+- Young job seekers.
+- Students from Tier 2 and Tier 3 cities.
+- Individuals looking for scholarships and government opportunities.
 
-Users provide relevant information about their educational stage, qualifications, and goals, or explore the available demonstration profile.
+Our goal is to make career and opportunity information more accessible to young people throughout India.
 
-**2. Choose an opportunity category**
+## 🚀 Our Vision
 
-Explore scholarships, internships, skill development, examinations, career pathways, or recruitment routes.
+We envision a future where a student's opportunities are not limited by their geographical location, financial background, or lack of awareness.
 
-**3. Understand the requirements**
+MARG aims to become a reliable starting point for discovering educational and professional pathways.
 
-Compare available profile information with the requirements presented for an opportunity.
-
-**4. Identify the gap**
-
-Understand which requirements appear to be met, which are not met, and which still need confirmation.
-
-**5. Find the next step**
-
-Explore suggested preparation actions and follow the official source to investigate or apply.
-
-The central idea is simple:
-
-**Discover → Understand → Prepare → Progress**
-
----
-
-## 🔐 Transparency & Reliability
-
-INDIGO follows several important principles:
-
-- Eligibility checks use explicit rules rather than AI-generated guesses.
-- Unknown information should be presented as **"Not sure"**, not treated as confirmed.
-- Official links are provided so users can verify information.
-- Indicative salary figures are not presented as guaranteed earnings or verified placement averages.
-- Recruitment directories are not presented as live vacancy feeds.
-- Programme listings do not automatically imply that applications are open.
-- Educational and career pathways are suggestions, not guaranteed outcomes.
-
-The platform is intended to support informed decisions, not replace official authorities, educational counsellors, or professional guidance.
-
----
+**We don't just want students to find opportunities. We want them to understand how to reach them.**
 
 ## 🛠️ Technology Stack
 
-INDIGO is built as a lightweight, browser-based web application.
+The current website prototype is built using:
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure and content |
-| CSS3 | Styling, responsive layouts, animations and themes |
-| JavaScript | Navigation, interactive tools, filtering and dynamic content |
-| Local Storage | Saving personal recruitment deadlines in the browser |
-| Google Fonts | Typography |
+- **HTML5** — Website structure.
+- **CSS3** — Styling, responsive layouts, animations, and visual design.
+- **JavaScript** — Navigation and interactive functionality.
+- **SVG** — Scalable visual elements and animations.
+- **GitHub** — Source-code management.
+- **GitHub Pages** — Potential static website hosting and deployment.
 
-### Technical Architecture
+The project currently uses a single-page HTML architecture with embedded CSS and JavaScript.
 
-- Single-file website architecture.
-- CSS and JavaScript embedded within the HTML document.
-- Client-side rendering and interactions.
-- No backend server required for the current prototype.
-- No database integration in the current prototype.
-- Responsive layouts for desktop and mobile screens.
-- Light theme by default, with an optional dark theme.
-- Reduced-motion support for users who prefer fewer animations.
+## 📱 Design Philosophy
 
----
+MARG follows these principles:
 
-## 🚀 Getting Started
+- **Accessibility:** Keep the experience understandable for students with different levels of digital familiarity.
+- **Simplicity:** Make important information easy to discover.
+- **Inclusivity:** Consider students from Tier 2 and Tier 3 cities.
+- **Responsiveness:** Support desktop and mobile screens.
+- **Clarity:** Present eligibility, qualifications, and opportunity information in an understandable way.
+- **Trust:** Prioritise reliable sources and official application links.
 
-You can run INDIGO locally without installing additional software.
+## 🔐 Data Transparency & Reliability
 
-### Option 1: Run on Your Computer
+Opportunity information must be presented responsibly.
 
-1. Download or clone this repository.
-2. Locate the main HTML file.
-3. Open the HTML file in a modern web browser.
-4. Explore the available sections and interactive tools.
+As the platform develops, each opportunity should ideally include:
 
-### Option 2: Clone the Repository
+- Source or issuing authority.
+- Eligibility criteria.
+- Application or recruitment status.
+- Relevant dates and deadlines.
+- Official application link.
+- Last-verified date.
 
-```bash
-git clone https://github.com/eryahya2011/opportunity-radar.git
-```
+Salary figures should be treated as indicative estimates rather than guaranteed earnings.
 
-Open the downloaded project folder and launch its HTML file in your browser.
+MARG aims to direct users towards official sources for final eligibility checks and applications.
 
-### Option 3: GitHub Pages
+## ⚙️ Current Project Status
 
-INDIGO can be hosted using GitHub Pages.
+MARG is currently a front-end prototype.
 
-1. Open the repository on GitHub.
-2. Navigate to **Settings → Pages**.
-3. Select the `main` branch and the root folder.
-4. Save the configuration.
-5. Open the published website URL after deployment.
+The existing implementation demonstrates the platform's concept, interface, navigation, and interactive experience.
 
-**Live Website:**  
-https://eryahya2011.github.io/opportunity-radar/
+The following capabilities would require further development before becoming fully operational services:
 
----
+- Live opportunity and vacancy updates.
+- Automated verification of government schemes.
+- User accounts and secure authentication.
+- Cross-device saved opportunities.
+- Personalised recommendations backed by real user data.
+- Backend infrastructure and persistent databases.
 
-## 📱 Accessibility & User Experience
-
-INDIGO aims to remain accessible to a broad range of students.
-
-Design considerations include:
-
-- Responsive layouts for different screen sizes.
-- Readable typography and clear navigation.
-- Large, touch-friendly interactive controls.
-- A light-first interface with an optional dark theme.
-- Reduced-motion support.
-- Simple language and structured information.
-- A lightweight, browser-based architecture.
-
-The intention is to make opportunity discovery approachable, including for users who may not have access to high-end devices.
-
----
-
-## ⚠️ Current Prototype Limitations
-
-INDIGO is an evolving prototype. Its current implementation has some limitations:
-
-- Opportunity information is based on curated starter data.
-- There is no automated live synchronisation with government portals.
-- Vacancy availability and application deadlines are not automatically verified.
-- Eligibility checks depend on the rules and information implemented in the prototype.
-- Personal deadline entries are stored locally in the browser.
-- Personal information and progress are not synchronised across devices.
-- There is no production authentication system or central user database.
-- Salary information is indicative and may vary significantly.
-
-These limitations are important considerations for future development.
-
----
+The prototype should not be mistaken for a fully operational live opportunity database.
 
 ## 🔮 Future Scope
 
-INDIGO has the potential to evolve into a more comprehensive opportunity-discovery ecosystem.
+Potential future developments include:
 
-Possible future improvements include:
+1. Verified and regularly updated opportunity databases.
+2. Personalised career and education recommendations.
+3. Scholarship eligibility assistance.
+4. Application deadline notifications.
+5. Saved opportunities and application tracking.
+6. Skill-development roadmaps.
+7. Integration with official government portals.
+8. Improved accessibility and multilingual support.
+9. Partnerships with educational institutions and organisations.
 
-1. **Verified Opportunity Database:** A regularly maintained database of scholarships, internships, schemes, and recruitment opportunities.
-2. **Automated Updates:** Reliable integrations or monitoring systems for official announcements and application windows.
-3. **Advanced Eligibility Matching:** More detailed eligibility comparisons using verified profile information and transparent rules.
-4. **Personalised Recommendations:** Better recommendations based on education, interests, skills, and goals.
-5. **Application Tracking:** A central place to track applications, important documents, and deadlines.
-6. **User Accounts:** Secure accounts and cross-device synchronisation.
-7. **Regional Accessibility:** Better language support and information relevant to different Indian states.
-8. **Verified Learning Resources:** Curated learning pathways and skill-development resources.
-9. **Institutional Partnerships:** Collaboration with educational institutions, employers, and verified opportunity providers.
+## 🤝 Social Impact
 
-The long-term objective is to connect students with the information and preparation they need to move towards meaningful opportunities.
+MARG aims to reduce the information gap between students who have access to career guidance and those who do not.
 
----
+By organising information about education, skills, scholarships, and employment, the platform seeks to help young people make more informed decisions about their futures.
 
-## 🇮🇳 Why INDIGO?
+Our belief:
 
-We believe that opportunities should not be limited by geography, awareness, or access to information.
-
-A student should not have to visit dozens of websites just to understand what they can pursue and what they need to do next.
-
-INDIGO is built around one belief:
-
-**Every student deserves a clearer path to their next opportunity.**
-
----
+**Talent is everywhere. Awareness of opportunities should be too.**
 
 ## 👨‍💻 Project Information
 
-**Project Name:** INDIGO  
-**Full Name:** India's Gateway to Opportunities  
-**Tagline:** Discover. Develop. Progress.  
-**Project Category:** Education, Career Guidance & Opportunity Discovery  
-**Platform:** Web Application  
-**Repository:** [GitHub — eryahya2011/opportunity-radar](https://github.com/eryahya2011/opportunity-radar)  
-**Live Demo:** [Open INDIGO](https://eryahya2011.github.io/opportunity-radar/)
+**Project Name:** MARG  
+**Full Form:** Making A Road to Growth  
+**Category:** Education, Career Guidance & Opportunity Discovery  
+**Primary Audience:** Indian Students and Young Job Seekers  
+**Project Type:** Web Application Prototype  
+**Repository:** [Opportunity-Radar](https://github.com/eryahya2011/Opportunity-Radar)
 
 ---
 
-### Built with a vision to make opportunities easier to find and pathways easier to follow.
+### MARG — Making A Road to Growth
 
-# INDIGO — Discover. Develop. Progress. 🇮🇳
+*Helping every student find a direction, discover an opportunity, and take the next step.*
