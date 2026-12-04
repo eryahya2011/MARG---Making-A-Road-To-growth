@@ -70,8 +70,83 @@ button,.btn{border-radius:8px;padding:.6rem 1.1rem;font-weight:500}
 #intro h1{font-weight:500}
 input,select,textarea{font-size:16px}button,.btn{min-height:44px}body{overflow-wrap:anywhere}
 @media(max-width:560px){main{padding:.9rem}.hero{padding:1rem 0}nav{padding:.5rem .6rem}nav button{padding:.4rem .5rem;font-size:.85rem;min-height:40px}.cta .btn{display:block;width:100%;margin:.4rem 0}.step{flex-wrap:wrap}.card{padding:.9rem}h2{font-size:1.4rem}}
+
+
+/* ===== NAVIGATION ICON ENHANCEMENT ===== */
+
+nav button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+nav button .nav-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+nav button:hover {
+  color: var(--pr2);
+  background: color-mix(in srgb, var(--pr2) 10%, transparent);
+  transform: translateY(-2px);
+  box-shadow: none;
+}
+
+nav button:hover .nav-icon {
+  transform: scale(1.18);
+}
+
+nav button:focus-visible {
+  outline: 2px solid var(--pr2);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav button,
+  nav button .nav-icon {
+    transition: none;
+  }
+}
+
+
+/* ===== FAQ QUESTION ENHANCEMENT ===== */
+.faq{display:grid;gap:.65rem}
+.faq details{border:1px solid var(--bd);border-radius:10px;padding:.9rem 1rem;background:var(--bg);transition:border-color .3s ease,background-color .3s ease,transform .3s ease,box-shadow .3s ease}
+.faq details:hover{border-color:var(--pr2);background:color-mix(in srgb,var(--pr2) 5%,var(--bg));transform:translateY(-2px);box-shadow:var(--sh)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;cursor:pointer;color:var(--tx);font-size:1.08rem;font-weight:600;line-height:1.4;transition:color .3s ease}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:0 0 auto;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:color-mix(in srgb,var(--pr) 10%,transparent);color:var(--pr);font-size:1.25rem;transition:transform .3s ease,background-color .3s ease,color .3s ease}
+.faq details:hover summary,.faq details[open] summary{color:var(--pr2)}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg);background:var(--pr2);color:var(--on)}
+.faq details p{font-size:.98rem;line-height:1.65;color:var(--mu);margin:.8rem 2.4rem .15rem 0;animation:faqReveal .35s ease both}
+@keyframes faqReveal{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){.faq summary{font-size:1rem}.faq details{padding:.8rem}}
+@media(prefers-reduced-motion:reduce){.faq details,.faq summary,.faq summary::after{transition:none}.faq details p{animation:none}}
+
 </style></head><body><div id="intro"><div class="radar" style="max-width:170px"><i style="top:25%;left:62%"></i><i style="top:66%;left:30%;animation-delay:1s"></i></div><h1>Opportunity Radar</h1><p>Scanning for your next step…</p><div class="ib"><div></div></div><button onclick="skipIntro()">Skip</button></div>
-<nav><b onclick="go('home')">Opportunity Radar</b><button onclick="go('profile')">My profile</button><button onclick="go('goals')">Goals</button><button onclick="go('journey')">My Journey</button><button onclick="go('check')">Is it real?</button><button onclick="go('sources')">Data sources</button><button onclick="go('roadmap')">Product roadmap</button><button onclick="tg()" aria-label="Toggle theme">Theme</button></nav>
+<nav><b onclick="go('home')">Opportunity Radar</b>
+<button onclick="go('profile')"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>My profile</button>
+<button onclick="go('goals')"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Goals</button>
+<button onclick="go('journey')"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5"/><path d="M4 7h12l-3 4 3 4H4"/><path d="M20 19h-8"/></svg>My Journey</button>
+<button onclick="go('check')"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg>Is it real?</button>
+<button onclick="go('sources')"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Data sources</button>
+<button onclick="go('roadmap')"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="7" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg>Product roadmap</button>
+<button onclick="tg()" aria-label="Toggle theme"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>Theme</button></nav>
 <div class="muted" style="text-align:center;font-size:.8rem;padding:.5rem 1rem">Demo mode · schemes researched from official pages on 4 Dec 2026 · confirm before applying · nothing you enter is stored</div>
 <main id="app"></main>
 <footer class="muted" style="text-align:center;padding:1.5rem;font-size:.85rem"><b>About:</b> Opportunity Radar shows students the gap and the path, not just a list. “Don’t just tell people what opportunities exist. Help them understand how to reach them.”<br><a href="#sources">Data sources</a> · <a href="#roadmap">Roadmap</a> · <b>Made with 💖 by Yahya, Class 11</b><br>Always confirm on the official website before applying.</footer>
@@ -118,7 +193,7 @@ home(){return`<section class="hero"><div><h1>Don’t just find opportunities. <s
 <h2 style="margin-top:2rem">What you get</h2><div class="grid"><div class="card ft rv"><span class="em">🔍</span><h3>Discovery</h3><p class="muted">Scholarships, internships, skilling and exams in one place, each with its official link.</p></div><div class="card ft rv"><span class="em">⚖️</span><h3>Eligibility check</h3><p class="muted">Plain rules compare your profile with each requirement. No AI guessing.</p></div><div class="card ft rv"><span class="em">🧭</span><h3>Pathway</h3><p class="muted">Not eligible yet? See exactly what to fix, in order, with target dates.</p></div><div class="card ft rv"><span class="em">📝</span><h3>Application readiness</h3><p class="muted">Documents and steps to prepare before you apply.</p></div><div class="card ft rv"><span class="em">⏰</span><h3>Deadline guardian</h3><p class="muted">Know what is expiring and what needs re-verification.</p></div><div class="card ft rv"><span class="em">🛡️</span><h3>Scam shield</h3><p class="muted">Paste a suspicious message and see the red flags.</p></div></div>
 <h2 style="margin-top:2rem">Meet Riya: a 60-second story</h2><div class="tl"><div class="rv"><b>Riya, Class 12, small town.</b> She hears about scholarships but can’t tell which one fits her.</div><div class="rv"><b>She enters 8 details.</b> No signup, nothing stored.</div><div class="rv"><b>The Radar shows her gap.</b> Requirements she has, ones she needs, and ones we honestly can’t check.</div><div class="rv"><b>She gets a dated path.</b> Fix the certificate, plan the marks, and see fallback goals she already qualifies for.</div><div class="rv"><b>She applies on the official site.</b> With confidence, and before the deadline.</div></div>
 <div class="card rv" style="margin-top:1.5rem"><div class="grid"><div class="stat"><div class="big" data-c="7">0</div>real schemes in this demo</div><div class="stat"><div class="big" data-c="100">0</div>% rule-based eligibility</div><div class="stat"><div class="big" data-c="0">0</div>invented facts</div><div class="stat"><div class="big" data-c="1">0</div>click to try Riya</div></div></div>
-<h2 style="margin-top:2rem">Questions</h2><div class="card rv"><details><summary>How is this different from myScheme or the National Scholarship Portal?</summary><p>They list schemes. We show your personal gap and the path to close it, then send you to the official page.</p></details><details><summary>Does AI decide my eligibility?</summary><p>No. Plain rules decide. Anything we can’t check is shown as “Not sure”.</p></details><details><summary>Is my data stored?</summary><p>No. This prototype keeps everything on your screen only.</p></details><details><summary>Is the data real?</summary><p>Entries come from official pages and are not independently verified, so always confirm. Every entry links to its source.</p></details></div>
+<h2 style="margin-top:2rem">Questions</h2><div class="card rv faq"><details><summary>How is this different from myScheme or the National Scholarship Portal?</summary><p>They list schemes. We show your personal gap and the path to close it, then send you to the official page.</p></details><details><summary>Does AI decide my eligibility?</summary><p>No. Plain rules decide. Anything we can’t check is shown as “Not sure”.</p></details><details><summary>Is my data stored?</summary><p>No. This prototype keeps everything on your screen only.</p></details><details><summary>Is the data real?</summary><p>Entries come from official pages and are not independently verified, so always confirm. Every entry links to its source.</p></details></div>
 <div class="cta rv"><h2>Ready to see your gap?</h2><p>It takes under a minute.</p><button class="btn" onclick="go('profile')">Start my gap analysis</button><button class="btn" onclick="pick('riya')">Try Riya</button><button class="btn" onclick="go('check')">Check a message</button></div>
 <div class="card rv" style="margin-top:1rem"><b>Impact:</b> Testing in progress: add your real number of testers here · <i class="muted">“Add a real student quote here.”</i></div>
 <p class="note">Information may change. Always confirm on the official website before applying.</p>`},
