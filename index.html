@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light"></html>><head><link rel="icon" type="image/png" href="indigo-logo.png"><meta charset="utf-8">
+<html lang="en" data-theme="light">
+<head>
+<link id="site-favicon" rel="icon" type="image/jpeg">
+<meta charset="utf-8"></html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>INDIGO | India's Gateway to Opportunities</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -331,4 +334,13 @@ const originalRoute=route;
 route=function(){originalRoute();const page=(location.hash||'#home').slice(1);if(page==='school')renderSchool();if(page==='college')renderCollege();if(page==='jobs')renderJobs();if(page==='schemes')renderSchemes();if(page==='careerExplorer')renderCareerExplorer();if(page==='skillGap')renderSkillGap();if(page==='calendar')renderRecruitmentDeadlines()};
 
 addEventListener("hashchange",route);route();
+// Use the existing embedded INDIGO logo as the browser favicon
+document.addEventListener("DOMContentLoaded", function () {
+    const logo = document.querySelector("nav .brand-logo");
+    const favicon = document.getElementById("site-favicon");
+
+    if (logo && favicon) {
+        favicon.href = logo.src;
+    }
+});
 </script></body></html>
