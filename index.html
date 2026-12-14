@@ -415,6 +415,79 @@ button,a{touch-action:manipulation}
 @media(max-width:760px){.marg-trust-grid{grid-template-columns:1fr}.marg-source-rules{grid-template-columns:repeat(2,minmax(0,1fr))}.marg-trust-notice{padding:.9rem}}
 @media(max-width:420px){.marg-source-rules{grid-template-columns:1fr}.marg-trust-hero h2{font-size:1.45rem}.marg-checker-card textarea{min-height:125px}}
 
+
+/* ===== Liquid Glass + 3D Realism Theme ===== */
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.18);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --glass-shadow: 0 8px 32px rgba(31, 38, 135, 0.18);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+/* Glass base for cards, panels, nav, buttons */
+nav.marg-topnav,
+.marg-more-panel,
+.card,
+.quick-action,
+.start-guide-card,
+.marg-primary-links .nav-primary,
+.more-menu-btn,
+.marg-panel-icon,
+.start-guide-icon {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+/* 3D depth on hover */
+nav.marg-topnav .nav-primary:hover,
+.quick-action:hover,
+.start-guide-card:hover,
+.more-menu-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(31, 38, 135, 0.28), inset 0 1px 0 rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.28) !important;
+}
+
+/* Icon 3D realism */
+.marg-panel-icon,
+.start-guide-icon,
+.quick-action > span {
+  background: linear-gradient(145deg, rgba(255,255,255,0.55), rgba(255,255,255,0.15)) !important;
+  border-radius: 12px !important;
+  box-shadow: 
+    0 4px 8px rgba(0,0,0,0.12),
+    inset 0 1px 1px rgba(255,255,255,0.7),
+    inset 0 -1px 1px rgba(0,0,0,0.08);
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,0.15));
+  font-size: 1.15rem;
+  display: grid;
+  place-items: center;
+}
+
+/* Liquid shine on nav */
+nav.marg-topnav {
+  background: linear-gradient(180deg, rgba(255,255,255,0.25), rgba(255,255,255,0.08)) !important;
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(255,255,255,0.4) !important;
+}
+
+/* Dark mode glass adjustments */
+:root[data-theme="dark"] {
+  --glass-bg: rgba(20, 25, 45, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+:root[data-theme="dark"] nav.marg-topnav,
+:root[data-theme="dark"] .marg-more-panel,
+:root[data-theme="dark"] .card {
+  background: var(--glass-bg) !important;
+}
 </style></head><body><div id="intro" class="marg-intro marg-cinematic-intro" aria-label="MARG introduction">
   <div class="marg-stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="marg-intro-sign"><span class="sign-dot"></span><span>YOUR NEXT STEP STARTS HERE</span><span class="sign-dot"></span></div>
