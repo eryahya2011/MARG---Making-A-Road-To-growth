@@ -914,4 +914,28 @@ addEventListener("hashchange",route);route();
  launcher.addEventListener('click',()=>panel.classList.contains('mc-open')?shut():open());close.addEventListener('click',shut);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('mc-open'))shut();});
 })();
 </script>
+<style>
+#mw{width:min(92vw,420px);padding:28px 24px;border:1px solid var(--bd);border-top:4px solid var(--pr2);border-radius:20px;background:var(--card);color:var(--tx);text-align:center}
+#mw::backdrop{background:rgba(8,12,26,.72);backdrop-filter:blur(4px)}
+#mw h2{margin:0 0 10px;font-size:1.7rem}
+#mw p{margin:0 0 20px;color:var(--mu);line-height:1.55}
+#mw button{display:block;width:100%;padding:13px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer}
+#mw-go{border:0;background:var(--pr);color:var(--on)}
+#mw-no{margin-top:8px;border:0;background:none;color:var(--mu)}
+</style>
+<dialog id="mw" aria-labelledby="mw-title">
+<h2 id="mw-title">Feeling stuck?</h2>
+<p>Meet <b>MARG Compass</b>, your built-in guide. Pick what you need and it points you to the right place: streams, careers, skills, jobs or scholarships.</p>
+<button id="mw-go" type="button" autofocus>Guide me</button>
+<button id="mw-no" type="button">I’ll explore on my own</button>
+</dialog>
+<script>
+(()=>{const d=document.getElementById('mw');
+const show=()=>{if(!d.open)d.showModal()};
+if(!document.getElementById('intro'))show();
+else new MutationObserver((_,o)=>{if(!document.getElementById('intro')){o.disconnect();show()}}).observe(document.body,{childList:true});
+document.getElementById('mw-no').onclick=()=>d.close();
+document.getElementById('mw-go').onclick=()=>{d.close();setTimeout(()=>document.getElementById('mc-launcher').click(),50)};
+})();
+</script>
 </body></html>
